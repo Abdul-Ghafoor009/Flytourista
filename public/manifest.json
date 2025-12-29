@@ -1,0 +1,9 @@
+{
+  "name": "Fly Turista Travel & Tours",
+  "short_name": "FlyTourista",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0b",
+  "theme_color": "#f97316",
+  "icons": []
+}
